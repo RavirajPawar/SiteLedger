@@ -16,9 +16,9 @@
 - [x] **T3.3** Create `SiteLedgerApplication`, `ProjectsViewModel`, and `ProjectDetailViewModel` exposing `StateFlow` UI states (loading, data, financial totals, error/backup status).
 
 ## Phase 4: Projects Dashboard UI
-- [ ] **T4.1** Setup Material 3 theme (slate/navy primary, emerald green income, crimson red outgoing) and Compose Navigation graph (`Login` -> `BiometricLock` -> `Dashboard` -> `ProjectDetail`).
-- [ ] **T4.2** Build `ProjectsDashboardScreen` with status filter chips (`All`, `In Progress`, `On Hold`, `Completed`), project cards (metadata + live Net P&L badge + quick Map/Call intents), empty state, and top-bar menu (`Change Password`, `Backup Status & Share`, `Sign Out`).
-- [ ] **T4.3** Build `AddEditProjectSheet` to create/update project metadata and status.
+- [x] **T4.1** Setup Material 3 theme (slate/navy primary, emerald green income, crimson red outgoing) and Compose Navigation graph (`Login` -> `BiometricLock` -> `Dashboard` -> `ProjectDetail`).
+- [x] **T4.2** Build `ProjectsDashboardScreen` with status filter chips (`All`, `In Progress`, `On Hold`, `Completed`), project cards (metadata + live Net P&L badge + quick Map/Call intents), empty state, and top-bar menu (`Change Password`, `Backup Status & Share`, `Sign Out`).
+- [x] **T4.3** Build `AddEditProjectSheet` to create/update project metadata and status.
 
 ## Phase 5: Transactions, Insights & Polish
 - [ ] **T5.1** Build `ProjectDetailScreen` with pinned Financial Insights Card (Total Income, Total Outgoing, Net Profit/Loss, visual spend bar) and transaction filter chips (`All`, `Outgoing`, `Income`).
