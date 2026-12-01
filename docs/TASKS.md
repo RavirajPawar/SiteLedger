@@ -1,9 +1,9 @@
 # SiteLedger — Task Tracker
 
 ## Phase 1: Project Setup, Models & Local JSON Backup
-- [ ] **T1.1** Configure Gradle dependencies: Firebase BoM (`firebase-firestore`, `firebase-auth`), `kotlinx-serialization-json`, `androidx.biometric:biometric`, Material 3, Compose Navigation, Material Icons Extended, Lifecycle ViewModel.
-- [ ] **T1.2** Create serializable data models (`Project`, `ProjectStatus`, `Transaction`, `TransactionType`, `PaymentMode`, `ProjectFinancialSummary`, `BackupSnapshot`) and INR currency/date formatting utilities (`en-IN`).
-- [ ] **T1.3** Build `LocalJsonBackupManager` that atomically writes/overwrites pretty-printed `siteledger_backup.json` (`write .tmp -> rename`) in app-private external documents dir, configures `FileProvider` for sharing, and exposes last backup timestamp.
+- [x] **T1.1** Configure Gradle dependencies: Firebase BoM (`firebase-firestore`, `firebase-auth`), `kotlinx-serialization-json`, `androidx.biometric:biometric`, Material 3, Compose Navigation, Material Icons Extended, Lifecycle ViewModel.
+- [x] **T1.2** Create serializable data models (`Project`, `ProjectStatus`, `Transaction`, `TransactionType`, `PaymentMode`, `ProjectFinancialSummary`, `BackupSnapshot`) and INR currency/date formatting utilities (`en-IN`).
+- [x] **T1.3** Build `LocalJsonBackupManager` that atomically writes/overwrites pretty-printed `siteledger_backup.json` (`write .tmp -> rename`) in app-private external documents dir, configures `FileProvider` for sharing, and exposes last backup timestamp.
 
 ## Phase 2: Auth, Biometric Lock & Launch Flow
 - [ ] **T2.1** Build `AuthRepository` wrapping Firebase Auth (`signInWithEmailAndPassword`, `changePassword` with `EmailAuthProvider` re-authentication, `sendPasswordResetEmail`, `signOut`, and `currentUser` state) and `AuthViewModel`.
