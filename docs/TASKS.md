@@ -11,9 +11,9 @@
 - [x] **T2.3** Build `LoginScreen` (invite-only Email/Password + Forgot Password), `BiometricLockScreen` (auto-prompts fingerprint/PIN on app launch when already signed in), and `ChangePasswordDialog`.
 
 ## Phase 3: Firestore Repository & ViewModels
-- [ ] **T3.1** Build `FirestoreDataSource` with offline persistence enabled and real-time `callbackFlow` listeners for `projects` and per-project `transactions`.
-- [ ] **T3.2** Build `SiteLedgerRepository` coordinating Firestore CRUD + automatic `LocalJsonBackupManager.writeBackup(...)` after every write operation.
-- [ ] **T3.3** Create `SiteLedgerApplication`, `ProjectsViewModel`, and `ProjectDetailViewModel` exposing `StateFlow` UI states (loading, data, financial totals, error/backup status).
+- [x] **T3.1** Build `FirestoreDataSource` with offline persistence enabled and real-time `callbackFlow` listeners for `projects` and per-project `transactions`.
+- [x] **T3.2** Build `SiteLedgerRepository` coordinating Firestore CRUD + automatic `LocalJsonBackupManager.writeBackup(...)` after every write operation.
+- [x] **T3.3** Create `SiteLedgerApplication`, `ProjectsViewModel`, and `ProjectDetailViewModel` exposing `StateFlow` UI states (loading, data, financial totals, error/backup status).
 
 ## Phase 4: Projects Dashboard UI
 - [ ] **T4.1** Setup Material 3 theme (slate/navy primary, emerald green income, crimson red outgoing) and Compose Navigation graph (`Login` -> `BiometricLock` -> `Dashboard` -> `ProjectDetail`).
