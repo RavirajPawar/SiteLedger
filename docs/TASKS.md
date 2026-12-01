@@ -21,7 +21,7 @@
 - [x] **T4.3** Build `AddEditProjectSheet` to create/update project metadata and status.
 
 ## Phase 5: Transactions, Insights & Polish
-- [ ] **T5.1** Build `ProjectDetailScreen` with pinned Financial Insights Card (Total Income, Total Outgoing, Net Profit/Loss, visual spend bar) and transaction filter chips (`All`, `Outgoing`, `Income`).
-- [ ] **T5.2** Build `AddEditTransactionSheet` defaulting to `OUTGOING` with 1-tap category chips, payment mode selector, date picker, and validation.
-- [ ] **T5.3** Add transaction edit & delete (with confirmation dialog), ensuring every write updates `project.updatedAt` and refreshes `siteledger_backup.json`.
-- [ ] **T5.4** Add search bar on Projects & Transactions, Backup Inspector dialog (last backup time, file size, Share JSON button), and document production Firestore Security Rules (`request.auth != null`).
+- [x] **T5.1** Build `ProjectDetailScreen` with pinned Financial Insights Card (Total Income, Total Outgoing, Net Profit/Loss, visual spend bar) and transaction filter chips (`All`, `Outgoing`, `Income`).
+- [x] **T5.2** Build `AddEditTransactionSheet` defaulting to `OUTGOING` with 1-tap category chips, payment mode selector, date picker, and validation.
+- [x] **T5.3** Add transaction edit & delete (with confirmation dialog), ensuring every write updates `project.updatedAt` and refreshes `siteledger_backup.json`.
+- [x] **T5.4** Add search bar on Projects & Transactions, Backup Inspector dialog (last backup time, file size, Share JSON button), and document production Firestore Security Rules (`request.auth != null`).
